@@ -2,7 +2,7 @@ KLASSIK SHIFRLAR KRIPTOTAHLIL DASTURI
 ======================================
 Muallif: Abdulxay Xakimov
 Universitet: TATU (Toshkent axborot texnologiyalari universiteti)
-Yil: 2025
+Yil: 2026
 
 DASTUR HAQIDA
 -------------
